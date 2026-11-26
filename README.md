@@ -36,9 +36,9 @@ Despliegue del contenedor de docker
 
 Creacion del topic "telemetria-frio"
 
-```docker exec -it kafka-kraft-5074 /opt/kafka/bin/kafka-topics.sh 
+`docker exec -it kafka-kraft-5074 /opt/kafka/bin/kafka-topics.sh
 --bootstrap-server localhost:9092 
---create --topic telemetria-frio --partitions 3 --replication-factor 1```
+--create --topic telemetria-frio --partitions 3 --replication-factor 1`
 
 ### 2. Python y ejecución
 
